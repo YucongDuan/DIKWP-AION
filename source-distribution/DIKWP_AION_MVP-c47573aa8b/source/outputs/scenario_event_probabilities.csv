@@ -1,0 +1,8 @@
+﻿event,probability_by_end,mean_year_if_occurs
+agent_week_horizon,0.9984,2030.0901442307693
+ac3_operational,0.9786,2033.9241773962804
+ac4_independent,0.6176,2035.6502590673574
+major_welfare_policy,0.7168,2035.37890625
+legal_guardian_status,0.0756,2035.9259259259259
+high_impact_agent_incident,0.4864,2035.328125
+human_ac_cogovernance_pilot,0.245,2035.72

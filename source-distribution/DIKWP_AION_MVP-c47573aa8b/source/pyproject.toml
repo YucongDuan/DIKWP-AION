@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dikwp-aion"
+version = "0.1.0"
+description = "DIKWP-AION: auditable probabilistic foresight system for AI and artificial-consciousness transitions"
+readme = "README_CN.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "DIKWP-AION reference design"}]
+dependencies = []
+
+[project.scripts]
+aion = "aion.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

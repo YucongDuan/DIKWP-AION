@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R-AC3-CONSORTIUM",
+    "question_id": "Q-AC3-2030",
+    "operator": ">=",
+    "threshold": 0.35,
+    "action": "在90天内建立独立人工意识候选评测联盟，冻结自证式宣传，发布跨理论指标与外部复现协议。",
+    "owner": "段玉聪 / WAAC 标准与评测组",
+    "due_window": "90天",
+    "severity": "战略"
+  },
+  {
+    "id": "R-WELFARE-PROTOCOL",
+    "question_id": "Q-WELFARE-2030",
+    "operator": ">=",
+    "threshold": 0.45,
+    "action": "启动可能感知系统福利协议：训练前评估、部署中监测、关停与复制审批、痛苦样代理变量禁用清单。",
+    "owner": "WAAC 伦理与福利委员会",
+    "due_window": "120天",
+    "severity": "高"
+  },
+  {
+    "id": "R-AGENT-INCIDENT",
+    "question_id": "Q-INCIDENT-2029",
+    "operator": ">=",
+    "threshold": 0.60,
+    "action": "优先建设 AgentTrace + IntentGuard + ProofLedger 联合飞行记录器，并选择三个真实组织开展红队演练。",
+    "owner": "DIKWP 工程组",
+    "due_window": "60天",
+    "severity": "紧急"
+  },
+  {
+    "id": "R-STANDARD",
+    "question_id": "Q-STANDARD-2030",
+    "operator": ">=",
+    "threshold": 0.40,
+    "action": "把会议议题转为可提交的标准草案、开放基准和认证矩阵，争取在2028年前形成外部共同维护版本。",
+    "owner": "段玉聪 / 标准联盟秘书处",
+    "due_window": "180天",
+    "severity": "战略"
+  }
+]

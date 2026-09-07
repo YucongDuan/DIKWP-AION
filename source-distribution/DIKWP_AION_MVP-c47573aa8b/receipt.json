@@ -1,0 +1,415 @@
+{
+  "schema": "safe-source-preparation/v1",
+  "status": "STRUCTURALLY_PREPARED_UNTESTED",
+  "prepared_at_utc": "2026-09-07T05:13:21.447697+00:00",
+  "source": {
+    "archive_path": "DIKWP_AION_MVP.zip",
+    "archive_bytes": 80230,
+    "sha256": "1da5d6cd72626bb462fec3e777dbfe2ecd4552a41da8d72268df3021bb6099f7",
+    "source_url": "https://raw.githubusercontent.com/YucongDuan/DIKWP-AION/85e46da4445c07ffb0b4d6f4038029396a4fb507/DIKWP_AION_MVP.zip",
+    "original_unchanged": true
+  },
+  "destination": "source-distribution/DIKWP_AION_MVP-c47573aa8b",
+  "unwrapped_directory": "DIKWP_AION_MVP",
+  "project_marker_directories": [
+    "."
+  ],
+  "limits": {
+    "max_entries": 20000,
+    "max_file_bytes": 103809024,
+    "max_total_bytes": 536870912,
+    "max_archive_bytes": 104857600,
+    "max_ratio": 200.0,
+    "max_path_depth": 64,
+    "max_path_bytes": 1024
+  },
+  "workflows": {
+    "included_in_source": false,
+    "authority": "",
+    "executed": false,
+    "default": "quarantine"
+  },
+  "warnings": [],
+  "files": [
+    {
+      "archive_path": "DIKWP_AION_MVP/",
+      "output_path": "source",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/",
+      "output_path": "source/src",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/",
+      "output_path": "source/src/aion",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/__init__.py",
+      "output_path": "source/src/aion/__init__.py",
+      "kind": "file",
+      "bytes": 66,
+      "sha256": "043f937eb552600c3815684e76b241e713feead94bed8f23830f3b01bf9d7bbb",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/utils.py",
+      "output_path": "source/src/aion/utils.py",
+      "kind": "file",
+      "bytes": 1048,
+      "sha256": "14c618f4e5532b5a6c2ee507abb07a0d35b431ccfad189a189352637b58286fb",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/storage.py",
+      "output_path": "source/src/aion/storage.py",
+      "kind": "file",
+      "bytes": 3103,
+      "sha256": "50ea656485f9d544e7d9de6fba9c4748b75b8151579bed07e0736d75b56b930b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/engine.py",
+      "output_path": "source/src/aion/engine.py",
+      "kind": "file",
+      "bytes": 6605,
+      "sha256": "cbd17bc539ce8b1c669f2d41edd3efd88002e4e014e950abb18ac319afb37330",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/consciousness.py",
+      "output_path": "source/src/aion/consciousness.py",
+      "kind": "file",
+      "bytes": 3332,
+      "sha256": "21a39d6b496b2e5d13831d370d2d53316f12aa1166caed2b17821b717b245286",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/scenario.py",
+      "output_path": "source/src/aion/scenario.py",
+      "kind": "file",
+      "bytes": 7916,
+      "sha256": "1cf8252229b99800f05a1cd270f525963f7ed5e2f055b95781ba19a0e18fe368",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/actions.py",
+      "output_path": "source/src/aion/actions.py",
+      "kind": "file",
+      "bytes": 1193,
+      "sha256": "d162a3fc9cf41c2fc39a579618d4e515bb7add253aea03e0d74e1b7d79a42efc",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/report.py",
+      "output_path": "source/src/aion/report.py",
+      "kind": "file",
+      "bytes": 5933,
+      "sha256": "014ace870fe4ed60017df4cb9535c4654806cf25baf894888a95eea7ad0e4e43",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/seed.py",
+      "output_path": "source/src/aion/seed.py",
+      "kind": "file",
+      "bytes": 2282,
+      "sha256": "a40b3b5839e198ddedd76c4ee5577cb4090ae05f17e8669d375dbf2847e7381e",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/src/aion/cli.py",
+      "output_path": "source/src/aion/cli.py",
+      "kind": "file",
+      "bytes": 3146,
+      "sha256": "2e3c407e79fd41c0f2a2c1d764fb934d471c848542ff69e6be72f8164b50753a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/config/",
+      "output_path": "source/config",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/config/action_rules.json",
+      "output_path": "source/config/action_rules.json",
+      "kind": "file",
+      "bytes": 1454,
+      "sha256": "ae6218f1eed5a1f5d57bc449b5b04c87398fad89f4279283b5a2268256ad1b4c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/config/indicator_template.json",
+      "output_path": "source/config/indicator_template.json",
+      "kind": "file",
+      "bytes": 612,
+      "sha256": "6fa2fcaf1308ac830531bb4a93c1c0f4fca4c55a1f7124cfba40f9dde9d17d8f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/data/",
+      "output_path": "source/data",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/data/seed_questions.json",
+      "output_path": "source/data/seed_questions.json",
+      "kind": "file",
+      "bytes": 6121,
+      "sha256": "299eba71f92e070ee4af1af9ace0609694cb56aa6572492c3eab52ee331e969e",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/data/seed_evidence.json",
+      "output_path": "source/data/seed_evidence.json",
+      "kind": "file",
+      "bytes": 8821,
+      "sha256": "0f7f78bc68ccc6c87a867652a2b9d5bfb261d798664ef0acf446f7bec0c03fbc",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/data/seed_forecasters.json",
+      "output_path": "source/data/seed_forecasters.json",
+      "kind": "file",
+      "bytes": 660,
+      "sha256": "c8b93bb61f9ec09d05fb23d3d596a674123cef32aa7ccd6be3e0a9a5bcede35b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/data/seed_forecasts.json",
+      "output_path": "source/data/seed_forecasts.json",
+      "kind": "file",
+      "bytes": 4248,
+      "sha256": "8241fd675b0aa78a424b744debb56e33ec336d23179b8687fd102e324f1aa4b0",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/tests/",
+      "output_path": "source/tests",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/tests/test_engine.py",
+      "output_path": "source/tests/test_engine.py",
+      "kind": "file",
+      "bytes": 853,
+      "sha256": "7d88a47b8e39cd5d3802ea2fbde9963340c19186f4f5094e558fee21f8b6fc0e",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/tests/test_consciousness.py",
+      "output_path": "source/tests/test_consciousness.py",
+      "kind": "file",
+      "bytes": 378,
+      "sha256": "553f1dd148f8e018055b960ad522df3052073d563a75eaef1a653199a34f512c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/tests/test_scenario.py",
+      "output_path": "source/tests/test_scenario.py",
+      "kind": "file",
+      "bytes": 243,
+      "sha256": "9b21bf533f543c96e29b2c4cf3445cb9de606e5c716735203884f815dee41971",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/",
+      "output_path": "source/outputs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/scenario_summary.json",
+      "output_path": "source/outputs/scenario_summary.json",
+      "kind": "file",
+      "bytes": 3375,
+      "sha256": "587047d15b1ef298689e39018b1d72926f4d24d4d63f0d576e3789df0a57de7b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/scenario_event_probabilities.csv",
+      "output_path": "source/outputs/scenario_event_probabilities.csv",
+      "kind": "file",
+      "bytes": 363,
+      "sha256": "02bf304775b1dd4a9801155b9c3aade1f8541bff9df0299d6ec00cc345cd3537",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/forecast_snapshot.md",
+      "output_path": "source/outputs/forecast_snapshot.md",
+      "kind": "file",
+      "bytes": 3898,
+      "sha256": "22a79ee41b09a97bab0c8beed350aed578338257a3bf935e1ca13f5fb1949b0d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/dashboard.html",
+      "output_path": "source/outputs/dashboard.html",
+      "kind": "file",
+      "bytes": 29036,
+      "sha256": "7e24a08767fca720e2472bcac33aad3da2e1edce56350c6db3f96439a9b34046",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/forecast_snapshot.json",
+      "output_path": "source/outputs/forecast_snapshot.json",
+      "kind": "file",
+      "bytes": 32645,
+      "sha256": "11aa2e21fd957530c05bd88fd13ac1030f6825ad0baba6c481d8275fcf6962e2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/ac_assessment.json",
+      "output_path": "source/outputs/ac_assessment.json",
+      "kind": "file",
+      "bytes": 731,
+      "sha256": "4a354eb3a5db53c30be31ec1a43747c8b1219c3094dcea3de6267b4985248a36",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/outputs/aion_demo.sqlite3",
+      "output_path": "source/outputs/aion_demo.sqlite3",
+      "kind": "file",
+      "bytes": 77824,
+      "sha256": "c3d0073dfe58285a45b26eb1ae0545efd3e92baa440dd9fc960a7dcd8e6b5b9f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/dashboard/",
+      "output_path": "source/dashboard",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/dashboard/forecast_snapshot.md",
+      "output_path": "source/dashboard/forecast_snapshot.md",
+      "kind": "file",
+      "bytes": 3898,
+      "sha256": "22a79ee41b09a97bab0c8beed350aed578338257a3bf935e1ca13f5fb1949b0d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/dashboard/dashboard.html",
+      "output_path": "source/dashboard/dashboard.html",
+      "kind": "file",
+      "bytes": 29036,
+      "sha256": "7e24a08767fca720e2472bcac33aad3da2e1edce56350c6db3f96439a9b34046",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/dashboard/forecast_snapshot.json",
+      "output_path": "source/dashboard/forecast_snapshot.json",
+      "kind": "file",
+      "bytes": 32645,
+      "sha256": "11aa2e21fd957530c05bd88fd13ac1030f6825ad0baba6c481d8275fcf6962e2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/docs/",
+      "output_path": "source/docs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/docs/SYSTEM_BOUNDARY.md",
+      "output_path": "source/docs/SYSTEM_BOUNDARY.md",
+      "kind": "file",
+      "bytes": 324,
+      "sha256": "c298cd07ed1f7d319996f93a0c5e7f2b3eab234debc1f0659afa09f7a7cf42d4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/pyproject.toml",
+      "output_path": "source/pyproject.toml",
+      "kind": "file",
+      "bytes": 540,
+      "sha256": "b2fcffec1a42ac23647adaafd96b894737a0fc0aa72ff343ed697f194474a39b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/README_CN.md",
+      "output_path": "source/README_CN.md",
+      "kind": "file",
+      "bytes": 2814,
+      "sha256": "e9cfb94379e5424813369aa480b8cf4a0339b98c61c1aa0ae0f8ea9ed13e1ae1",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AION_MVP/LICENSE",
+      "output_path": "source/LICENSE",
+      "kind": "file",
+      "bytes": 112,
+      "sha256": "13d2682a26fd3860826958e2b91c40da42d6cfd3022074f9d804fd685286526b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    }
+  ],
+  "evidence_boundary": "Safety of ZIP paths/budgets only. No code, install, build, tests, network, git operation, license reassignment, or certification was performed.",
+  "nested_archive_policy": "Each ZIP recursively inspected to bounded depth; all versions preserved; see root SOURCE_PROVENANCE.json."
+}

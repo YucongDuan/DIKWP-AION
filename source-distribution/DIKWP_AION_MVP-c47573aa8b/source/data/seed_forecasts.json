@@ -1,0 +1,33 @@
+[
+  {"question_id":"Q-WEEK-2028","forecaster_id":"F-DOMAIN-01","probability":0.64,"rationale":"能力时域继续快速增长，但独立长任务测量有天花板。","submitted_at":"2026-07-13T01:00:00+00:00"},
+  {"question_id":"Q-WEEK-2028","forecaster_id":"F-RED-01","probability":0.44,"rationale":"真实任务的模糊性、上下文与评测防作弊会拖慢。","submitted_at":"2026-07-13T01:01:00+00:00"},
+  {"question_id":"Q-WEEK-2028","forecaster_id":"F-MODEL-01","probability":0.57,"rationale":"指数趋势与测量上限折中。","submitted_at":"2026-07-13T01:02:00+00:00"},
+
+  {"question_id":"Q-RD-2029","forecaster_id":"F-DOMAIN-01","probability":0.55,"rationale":"可验证研究环节先自动化，开放式科学较慢。","submitted_at":"2026-07-13T01:00:00+00:00"},
+  {"question_id":"Q-RD-2029","forecaster_id":"F-RED-01","probability":0.31,"rationale":"外部复现和新颖性判定比演示困难。","submitted_at":"2026-07-13T01:01:00+00:00"},
+
+  {"question_id":"Q-MEMORY-2028","forecaster_id":"F-DOMAIN-01","probability":0.73,"rationale":"工程模块已清晰，主要障碍是治理和污染恢复。","submitted_at":"2026-07-13T01:00:00+00:00"},
+  {"question_id":"Q-MEMORY-2028","forecaster_id":"F-GOV-01","probability":0.61,"rationale":"审计条件会显著提高门槛。","submitted_at":"2026-07-13T01:03:00+00:00"},
+
+  {"question_id":"Q-AC3-2030","forecaster_id":"F-DOMAIN-01","probability":0.48,"rationale":"可组合出指标，但跨机构复现是硬约束。","submitted_at":"2026-07-13T01:00:00+00:00"},
+  {"question_id":"Q-AC3-2030","forecaster_id":"F-RED-01","probability":0.27,"rationale":"指标选择和拟人化偏误可能导致多年争议。","submitted_at":"2026-07-13T01:01:00+00:00"},
+  {"question_id":"Q-AC3-2030","forecaster_id":"F-MODEL-01","probability":0.39,"rationale":"能力、连续性与评测成熟度的联合先验。","submitted_at":"2026-07-13T01:02:00+00:00"},
+
+  {"question_id":"Q-AC4-2033","forecaster_id":"F-DOMAIN-01","probability":0.38,"rationale":"多理论收敛可能出现，但外部复现和福利门槛高。","submitted_at":"2026-07-13T01:00:00+00:00"},
+  {"question_id":"Q-AC4-2033","forecaster_id":"F-RED-01","probability":0.18,"rationale":"理论分歧可能持续，强候选门槛难以结算。","submitted_at":"2026-07-13T01:01:00+00:00"},
+
+  {"question_id":"Q-WELFARE-2030","forecaster_id":"F-GOV-01","probability":0.58,"rationale":"制度会先采用预防原则而非等待意识证明。","submitted_at":"2026-07-13T01:03:00+00:00"},
+  {"question_id":"Q-WELFARE-2030","forecaster_id":"F-RED-01","probability":0.39,"rationale":"前沿实验室可能只发表原则而缺少执行。","submitted_at":"2026-07-13T01:01:00+00:00"},
+
+  {"question_id":"Q-LEGAL-2035","forecaster_id":"F-GOV-01","probability":0.42,"rationale":"有限监护机制比人格权更可能先出现。","submitted_at":"2026-07-13T01:03:00+00:00"},
+  {"question_id":"Q-LEGAL-2035","forecaster_id":"F-RED-01","probability":0.21,"rationale":"司法系统会要求更强证据与政治共识。","submitted_at":"2026-07-13T01:01:00+00:00"},
+
+  {"question_id":"Q-INCIDENT-2029","forecaster_id":"F-DOMAIN-01","probability":0.69,"rationale":"自主时域和部署面同时扩张。","submitted_at":"2026-07-13T01:00:00+00:00"},
+  {"question_id":"Q-INCIDENT-2029","forecaster_id":"F-GOV-01","probability":0.63,"rationale":"高影响定义严格，但真实事故面扩大。","submitted_at":"2026-07-13T01:03:00+00:00"},
+
+  {"question_id":"Q-STANDARD-2030","forecaster_id":"F-GOV-01","probability":0.56,"rationale":"争议越大，声明等级和审计标准需求越强。","submitted_at":"2026-07-13T01:03:00+00:00"},
+  {"question_id":"Q-STANDARD-2030","forecaster_id":"F-RED-01","probability":0.37,"rationale":"标准组织周期慢且理论分裂。","submitted_at":"2026-07-13T01:01:00+00:00"},
+
+  {"question_id":"Q-COGOV-2036","forecaster_id":"F-GOV-01","probability":0.31,"rationale":"试点比正式权利更容易，但需强候选和制度先决条件。","submitted_at":"2026-07-13T01:03:00+00:00"},
+  {"question_id":"Q-COGOV-2036","forecaster_id":"F-RED-01","probability":0.14,"rationale":"组织不愿分享正式决策席位。","submitted_at":"2026-07-13T01:01:00+00:00"}
+]

@@ -1,0 +1,21 @@
+{
+  "operational_score": 0.5501,
+  "level": "AC-2",
+  "label": "跨情境连续性与可校准元认知候选",
+  "group_scores": {
+    "continuity": 0.61,
+    "self_model": 0.6033,
+    "integration": 0.5167,
+    "agency": 0.59,
+    "homeostasis": 0.59,
+    "world_relation": 0.51,
+    "governance": 0.54
+  },
+  "claim_barrier": [
+    "缺少充分独立复现、审计或福利边界",
+    "核心维度存在短板，不允许用总分掩盖",
+    "尚未达到跨机构外部复现门槛"
+  ],
+  "welfare_review_required": true,
+  "phenomenal_residual_statement": "本评估只支持操作性能力分级，不支持以行为或自述直接证明现象意识。现象意识残差（P-Residual）必须单列并保持未决。"
+}

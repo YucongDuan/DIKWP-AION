@@ -1,0 +1,6 @@
+[
+  {"id": "F-DOMAIN-01", "name": "能力趋势组", "forecaster_type": "human_panel", "domain": "AI能力", "brier_mean": 0.17, "n_resolved": 18, "base_weight": 1.0},
+  {"id": "F-GOV-01", "name": "制度与治理组", "forecaster_type": "human_panel", "domain": "治理", "brier_mean": 0.21, "n_resolved": 14, "base_weight": 1.0},
+  {"id": "F-RED-01", "name": "反方与慢变量组", "forecaster_type": "red_team", "domain": "反证", "brier_mean": 0.19, "n_resolved": 11, "base_weight": 1.05},
+  {"id": "F-MODEL-01", "name": "基线统计模型", "forecaster_type": "machine", "domain": "跨域", "brier_mean": 0.23, "n_resolved": 20, "base_weight": 0.9}
+]

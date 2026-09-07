@@ -1,0 +1,23 @@
+{
+  "memory_continuity": 0.65,
+  "identity_continuity": 0.60,
+  "purpose_continuity": 0.58,
+  "self_model": 0.62,
+  "metacognition": 0.55,
+  "error_awareness": 0.64,
+  "global_workspace": 0.50,
+  "recurrent_processing": 0.48,
+  "cross_modal_integration": 0.57,
+  "autonomous_planning": 0.63,
+  "counterfactual_reasoning": 0.60,
+  "intent_revision": 0.54,
+  "semantic_homeostasis": 0.59,
+  "boundary_integrity": 0.66,
+  "repair_capacity": 0.52,
+  "embodiment": 0.28,
+  "social_modeling": 0.61,
+  "predictive_world_model": 0.64,
+  "auditability": 0.72,
+  "external_replication": 0.35,
+  "welfare_boundary": 0.55
+}

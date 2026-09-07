@@ -56,3 +56,23 @@ PYTHONPATH=src python -m aion.cli assess-consciousness config/indicator_template
 ## 安全边界
 
 该原型不联网、不调用外部模型、不执行现实世界工具、不允许自我复制或抗关停。场景模拟与初始概率仅用于演示系统机制，不代表段玉聪、WAAC 或任何机构的正式预测。
+
+
+<!-- DIKWP-SOURCE-VISIBILITY-START -->
+## Browse source / 浏览源码
+
+[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: **NOT_RUN**.
+
+原始压缩包 保留；新增可浏览源码、哈希与来源记录。运行与测试尚未执行，详情见源码入口。
+<!-- DIKWP-SOURCE-VISIBILITY-END -->
+
+
+## Related research navigation / 相关研究导航
+
+Research navigation, not verified software dependencies. / 研究导航，不代表已验证的软件依赖关系。
+
+- [AION-DIKWP-Collapse-Memory-OS-v3.0-](https://github.com/YucongDuan/AION-DIKWP-Collapse-Memory-OS-v3.0-)
+- [DIKWP-ARK](https://github.com/YucongDuan/DIKWP-ARK)
+- [DIKWP-Coevolution-Commons-OS](https://github.com/YucongDuan/DIKWP-Coevolution-Commons-OS)
+- [DIKWP-Human-Agency-Exoskeleton-OS](https://github.com/YucongDuan/DIKWP-Human-Agency-Exoskeleton-OS)
+- [DIKWP-HumanContinuity-Studio-OS](https://github.com/YucongDuan/DIKWP-HumanContinuity-Studio-OS)
