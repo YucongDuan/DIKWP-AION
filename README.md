@@ -1,6 +1,8 @@
 # DIKWP-AION
 
-**Auditable forecasting for AI and artificial-consciousness research.**
+Created by Yucong Duan (段玉聪).
+
+Auditable forecasting for AI and artificial-consciousness research.
 
 [Chinese reference](README.zh-CN.md) · [Browse the published source](SOURCE_INDEX.md) · [DIKWP research hub](https://github.com/YucongDuan/YucongDuan)
 
@@ -64,10 +66,14 @@ The reference prototype operates without a network client, external model calls 
 
 ## Language and verification
 
-This README is the English entry point. Packaged reports, examples and interface strings retain their original release languages. The prior source-publication record marks runtime tests **NOT_RUN**; this documentation translation does not add a new runtime verification claim.
+This README is the English entry point. Packaged reports, examples and interface strings retain their original release languages. The prior source-publication record marks runtime tests NOT_RUN; this documentation translation does not add a new runtime verification claim.
 
 ## Related research
 
 [AION Collapse Memory](https://github.com/YucongDuan/AION-DIKWP-Collapse-Memory-OS-v3.0-) · [DIKWP-ARK](https://github.com/YucongDuan/DIKWP-ARK) · [Coevolution Commons](https://github.com/YucongDuan/DIKWP-Coevolution-Commons-OS) · [Human Agency Exoskeleton](https://github.com/YucongDuan/DIKWP-Human-Agency-Exoskeleton-OS) · [Human Continuity Studio](https://github.com/YucongDuan/DIKWP-HumanContinuity-Studio-OS)
 
 These links indicate related research, not verified software dependencies. See [LICENSE](LICENSE) for reuse terms.
+
+## Current interface presentation
+
+[Open the interface source](source-distribution/DIKWP_AION_MVP-c47573aa8b/source/outputs/dashboard.html) from the current repository download. See [interface and authorship notes](INTERFACE_NOTES.md) for English coverage, report generation and validation scope.

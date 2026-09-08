@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+if __package__:
+    from ._ui_presentation import localize_html as _ui_localize_html
+else:
+    from _ui_presentation import localize_html as _ui_localize_html
+
+
 import html
 import json
 from pathlib import Path
@@ -70,7 +76,7 @@ def render_html(snapshot_bundle: dict[str, Any], scenario: dict[str, Any], actio
     scenario_html = "".join(
         f"<li>{html.escape(name)}：{pct(p)}</li>" for name, p in scenario["scenario_distribution"].items()
     )
-    return f"""<!doctype html>
+    return _ui_localize_html(f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DIKWP-AION 预测仪表盘</title>
 <style>
@@ -90,15 +96,15 @@ table{{width:100%;border-collapse:collapse}}th,td{{padding:10px;border-bottom:1p
 <section class="card"><h2>2036 场景分布</h2><ul>{scenario_html}</ul></section>
 <section class="card"><h2>行动票据</h2><ul>{action_html}</ul></section>
 <section class="card"><h2>边界</h2><p>本原型预测可观测、可结算的能力与制度事件，不以语言自述证明主观体验。所有初始概率与似然比均为演示先验，必须通过真实预测赛、回测与外部评审更新。</p></section></main>
-<script>window.AION_DATA={payload};</script></body></html>"""
+<script>window.AION_DATA={payload};</script></body></html>""")
 
 
 def write_reports(snapshot_bundle: dict[str, Any], scenario: dict[str, Any], actions: list[dict[str, Any]], out_dir: str | Path) -> None:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "forecast_snapshot.md").write_text(render_markdown(snapshot_bundle, scenario, actions), encoding="utf-8")
-    (out / "dashboard.html").write_text(render_html(snapshot_bundle, scenario, actions), encoding="utf-8")
+    (out / "forecast_snapshot.md").write_text(_ui_localize_html(render_markdown(snapshot_bundle, scenario, actions)), encoding="utf-8")
+    (out / "dashboard.html").write_text(_ui_localize_html(render_html(snapshot_bundle, scenario, actions)), encoding="utf-8")
     (out / "forecast_snapshot.json").write_text(
-        json.dumps({"snapshots": snapshot_bundle, "scenario": scenario, "actions": actions}, ensure_ascii=False, indent=2),
+        _ui_localize_html(json.dumps({"snapshots": snapshot_bundle, "scenario": scenario, "actions": actions}, ensure_ascii=False, indent=2)),
         encoding="utf-8",
     )
